@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use RELAY, please cite the arXiv preprint below."
+title: "RELAY: Selective Self-Distillation with Adaptive Hand-off for Rubric-Based Reinforcement Learning"
+type: software
+authors:
+  - name: RELAY contributors
+repository-code: "https://github.com/kunwang392/RELAY"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "RELAY: Selective Self-Distillation with Adaptive Hand-off for Rubric-Based Reinforcement Learning"
+  authors:
+    - given-names: Kunwang
+      family-names: Zheng
+      affiliation: University of Science and Technology of China
+    - given-names: Xinyu
+      family-names: Sun
+      affiliation: Fudan University
+    - given-names: Yu
+      family-names: Cao
+      affiliation: Alibaba Group
+    - given-names: Shuocheng
+      family-names: Li
+      affiliation: Alibaba Group
+    - given-names: Lei
+      family-names: Cheng
+      affiliation: Alibaba Group
+    - given-names: Ying
+      family-names: Liu
+      affiliation: Alibaba Group
+    - given-names: Qilong
+      family-names: Zhang
+      affiliation: Alibaba Group
+    - given-names: Jinlong
+      family-names: Chen
+      affiliation: Alibaba Group
+    - given-names: Hua
+      family-names: Yang
+      affiliation: Alibaba Group
+    - given-names: Qianglong
+      family-names: Chen
+      affiliation: Alibaba Group
+  journal: arXiv
+  year: 2026
+  doi: "10.48550/arXiv.2610.17623"
+  url: "https://arxiv.org/abs/2610.17623"
