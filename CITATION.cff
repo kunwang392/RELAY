@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use RELAY, please cite the arXiv preprint below."
-title: "RELAY: Selective Self-Distillation with Adaptive Hand-off for Rubric-Based Reinforcement Learning"
+title: "RELAY: Selective Self-Distillation with Adaptive Teacher Retirement for Rubric-Based Reinforcement Learning"
 type: software
 authors:
   - name: RELAY contributors
@@ -8,7 +8,7 @@ repository-code: "https://github.com/kunwang392/RELAY"
 license: Apache-2.0
 preferred-citation:
   type: article
-  title: "RELAY: Selective Self-Distillation with Adaptive Hand-off for Rubric-Based Reinforcement Learning"
+  title: "RELAY: Selective Self-Distillation with Adaptive Teacher Retirement for Rubric-Based Reinforcement Learning"
   authors:
     - given-names: Kunwang
       family-names: Zheng

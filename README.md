@@ -1,4 +1,4 @@
-# RELAY: Selective Self-Distillation with Adaptive Hand-off for Rubric-Based Reinforcement Learning
+# RELAY: Selective Self-Distillation with Adaptive Teacher Retirement for Rubric-Based Reinforcement Learning
 
 [**arXiv:2610.17623**](https://arxiv.org/abs/2610.17623) ·
 [Paper (PDF)](https://arxiv.org/pdf/2610.17623) ·
@@ -217,12 +217,10 @@ figures in this README.
 ## Citation
 
 If you use RELAY, please cite the [arXiv preprint](https://arxiv.org/abs/2610.17623).
-The BibTeX entry follows the arXiv record. The [v3 PDF](https://arxiv.org/pdf/2610.17623v3)
-uses *Adaptive Teacher Retirement* in place of *Adaptive Hand-off* in the title.
 
 ```bibtex
 @misc{zheng2026relayselectiveselfdistillationadaptive,
-  title         = {{RELAY}: Selective Self-Distillation with Adaptive Hand-off for Rubric-Based Reinforcement Learning},
+  title         = {{RELAY}: Selective Self-Distillation with Adaptive Teacher Retirement for Rubric-Based Reinforcement Learning},
   author        = {Kunwang Zheng and Xinyu Sun and Yu Cao and Shuocheng Li and Lei Cheng and
                    Ying Liu and Qilong Zhang and Jinlong Chen and Hua Yang and Qianglong Chen},
   year          = {2026},
